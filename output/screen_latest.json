@@ -1,19 +1,18 @@
 {
- "date": "2026-12-02",
- "universe": 1154,
- "priced": 1152,
- "fundamentals": 1152,
+ "date": "2026-12-03",
+ "universe": 1354,
+ "priced": 1350,
+ "fundamentals": 1350,
  "fundamentals_by_source": {
-  "yfinance": 1152
+  "yfinance": 1350
  },
- "scored": 1146,
+ "scored": 1342,
  "kept": 150,
- "errors": {
-  "KR": "<HTTPError 404: 'Not Found'>"
- },
+ "errors": {},
  "universe_by_market": {
   "US": 903,
-  "UK": 251
+  "UK": 251,
+  "KR": 200
  },
  "us_notes": [
   "iShares failed: StopIteration()",
@@ -21,10 +20,12 @@
  ],
  "fundamentals_notes": [
   "SEC failed: RuntimeError(\"SEC ticker map unavailable {'status': 403, 'status_txt': 403}\")",
+  "KRX failed: KeyError(\"None of [Index(['BPS', 'PER', 'PBR', 'EPS', 'DIV', 'DPS'], dtype='object')] are in the [columns]\")",
   "SEC unavailable: yfinance used for every US name"
  ],
  "kept_by_market": {
-  "US": 116,
+  "US": 82,
+  "KR": 34,
   "UK": 34
  }
 }
