@@ -1,17 +1,17 @@
 {
- "date": "2026-12-04",
- "universe": 1354,
- "priced": 1349,
- "fundamentals": 1349,
+ "date": "2026-12-07",
+ "universe": 1353,
+ "priced": 1350,
+ "fundamentals": 1350,
  "fundamentals_by_source": {
-  "yfinance": 1349
+  "yfinance": 1350
  },
- "scored": 1341,
+ "scored": 1334,
  "kept": 150,
  "errors": {},
  "universe_by_market": {
   "US": 903,
-  "UK": 251,
+  "UK": 250,
   "KR": 200
  },
  "us_notes": [
