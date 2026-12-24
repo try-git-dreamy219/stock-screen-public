@@ -1,18 +1,19 @@
 {
- "date": "2026-12-23",
- "universe": 1354,
- "priced": 1352,
- "fundamentals": 1352,
+ "date": "2026-12-24",
+ "universe": 1154,
+ "priced": 1152,
+ "fundamentals": 1152,
  "fundamentals_by_source": {
-  "yfinance": 1352
+  "yfinance": 1152
  },
- "scored": 1335,
+ "scored": 1147,
  "kept": 150,
- "errors": {},
+ "errors": {
+  "KR": "ValueError('Failed to load data from http://data.krx.co.kr/comm/bldAttendant/executeForResourceBundle.cmd?baseName=krx.mdc.i18n.component&key=B128.bld')"
+ },
  "universe_by_market": {
   "US": 902,
-  "UK": 252,
-  "KR": 200
+  "UK": 252
  },
  "us_notes": [
   "iShares failed: StopIteration()",
@@ -20,12 +21,10 @@
  ],
  "fundamentals_notes": [
   "SEC failed: RuntimeError(\"SEC ticker map unavailable {'status': 403, 'status_txt': 403}\")",
-  "KRX failed: KeyError(\"None of [Index(['BPS', 'PER', 'PBR', 'EPS', 'DIV', 'DPS'], dtype='object')] are in the [columns]\")",
   "SEC unavailable: yfinance used for every US name"
  ],
  "kept_by_market": {
-  "US": 82,
-  "UK": 34,
-  "KR": 34
+  "US": 116,
+  "UK": 34
  }
 }
