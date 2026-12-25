@@ -1,19 +1,19 @@
 {
- "date": "2026-12-24",
- "universe": 1154,
- "priced": 1152,
- "fundamentals": 1152,
+ "date": "2026-12-25",
+ "universe": 1355,
+ "priced": 1354,
+ "fundamentals": 1354,
  "fundamentals_by_source": {
-  "yfinance": 1152
+  "krx": 200,
+  "yfinance": 1354
  },
- "scored": 1147,
+ "scored": 1349,
  "kept": 150,
- "errors": {
-  "KR": "ValueError('Failed to load data from http://data.krx.co.kr/comm/bldAttendant/executeForResourceBundle.cmd?baseName=krx.mdc.i18n.component&key=B128.bld')"
- },
+ "errors": {},
  "universe_by_market": {
-  "US": 902,
-  "UK": 252
+  "US": 903,
+  "UK": 252,
+  "KR": 200
  },
  "us_notes": [
   "iShares failed: StopIteration()",
@@ -24,7 +24,8 @@
   "SEC unavailable: yfinance used for every US name"
  ],
  "kept_by_market": {
-  "US": 116,
-  "UK": 34
+  "US": 82,
+  "UK": 34,
+  "KR": 34
  }
 }
