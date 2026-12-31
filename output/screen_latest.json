@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "universe": 1355,
  "priced": 1354,
  "fundamentals": 1354,
@@ -7,7 +7,7 @@
   "krx": 200,
   "yfinance": 1354
  },
- "scored": 1348,
+ "scored": 1349,
  "kept": 150,
  "errors": {},
  "universe_by_market": {
